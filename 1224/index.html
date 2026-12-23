@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>メールの確認：採用のご担当の方へ、ご転送いただけませんか</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f1ef;color:#111;font-family:'Hiragino Sans','Yu Gothic',Meiryo,sans-serif;line-height:1.7}
+header{max-width:760px;margin:0 auto;padding:28px 20px 16px}
+h1{font-size:21px;line-height:1.5;margin:0 0 10px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;margin:0 0 14px;font-size:14px}dt{color:#666}dd{margin:0}
+.note{font-size:13px;color:#555;margin:0 0 16px}
+button{font:inherit;font-size:14px;min-height:44px;padding:0 18px;border:1px solid #111;background:#fff;color:#111;cursor:pointer}
+button+button{border-left:0}button[aria-pressed=true]{background:#111;color:#fff}
+button:focus-visible{outline:3px solid #FFE100;outline-offset:2px}
+main{padding:0 20px 48px}iframe{display:block;width:100%;max-width:720px;margin:0 auto;border:0;background:#fff;height:1100px}
+iframe.sp{max-width:375px}
+@media(max-width:640px){.sw{display:none}main{padding:0 0 32px}}
+</style></head><body>
+<header><h1>採用のご担当の方へ、ご転送いただけませんか</h1>
+<dl><dt>差出人</dt><dd>ウィルク株式会社 石垣幸大</dd><dt>一覧に出る一文</dt><dd>10万円で作る採用サイトの見本を、3つご用意しました。</dd><dt>送り先</dt><dd>テスト1（175人）</dd><dt>配信予定</dt><dd>2026年12月24日（木）9:12（未予約）</dd></dl>
+<p class="note">宛名は見本です。実際は、お一人ずつの会社名とお名前が入ります。お問い合わせ先には石垣のメールアドレスが入ります。このページでは、配信停止の「こちら」は動きません。</p>
+<div class="sw"><button type="button" aria-pressed="true" data-c="">パソコン</button><button type="button" aria-pressed="false" data-c="sp">スマートフォン</button></div></header>
+<main><iframe src="mail.html" title="メールの本文"></iframe></main>
+<script>
+const f=document.querySelector('iframe'),b=document.querySelectorAll('button');
+const fit=()=>{const d=f.contentDocument;if(d&&d.body){f.style.height='0';f.style.height=d.documentElement.scrollHeight+'px'}};
+f.addEventListener('load',fit);addEventListener('resize',fit);if(f.contentDocument&&f.contentDocument.readyState==='complete')fit();
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));f.className=x.dataset.c;fit()});
+</script></body></html>
