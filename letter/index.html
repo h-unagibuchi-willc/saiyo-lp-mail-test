@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="viewport" content="width=device-width,initial-scale=1"><title>メールの確認：テスト2とテスト3</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f1ef;color:#111;font:16px/1.7 'Hiragino Sans','Yu Gothic',Meiryo,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 48px}h1{font-size:22px;margin:0 0 6px}h2{font-size:17px;margin:32px 0 8px}p{margin:0 0 8px;font-size:14px;color:#444}
+ul{list-style:none;margin:0;padding:0;background:#fff;border:1px solid #ccc}li{padding:14px 16px;border-top:1px solid #ddd}li:first-child{border:0}li b,li span,li small{display:block}li b{font-size:14px}li span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px;color:#666}li strong{color:#111}li small{color:#555;font-size:13px}
+button{font:inherit;font-size:14px;min-height:44px;padding:0 18px;border:1px solid #111;background:#fff;color:#111;cursor:pointer}button+button{border-left:0}button[aria-pressed=true]{background:#111;color:#fff}button:focus-visible{outline:3px solid #FFE100;outline-offset:2px}
+iframe{display:block;width:100%;margin:12px 0 0;border:1px solid #ccc;background:#fff;height:900px}iframe.sp{max-width:375px}@media(max-width:640px){.sw{display:none}}
+</style></head><body><main><h1>年明けに送る予定のメール（件名2種類）の確認</h1><p>本文は同じで、違うのは件名だけです。配信日は、まだ決まっていません。</p>
+<h2>受信箱での見え方</h2><ul><li><b>ウィルク株式会社 石垣幸大</b><span><strong>採用サイトについて</strong>　見本株式会社 見本様 以前、展示会で名刺をいただきました、ウィルクの石垣です。</span><small>テスト2（196人）</small></li><li><b>ウィルク株式会社 石垣幸大</b><span><strong>この採用サイト、いくらに見えますか</strong>　見本株式会社 見本様 以前、展示会で名刺をいただきました、ウィルクの石垣です。</span><small>テスト3（196人）</small></li></ul>
+<h2>本文</h2><p>宛名は見本です。実際は、お一人ずつの会社名とお名前が入ります。お問い合わせ先には石垣のメールアドレスが、リンクには計測用の文字が付いたURLが入ります。このページでは、配信停止の「こちら」は動きません。</p>
+<div class="sw"><button type="button" aria-pressed="true" data-c="">パソコン</button><button type="button" aria-pressed="false" data-c="sp">スマートフォン</button></div>
+<iframe src="mail.html" title="メールの本文"></iframe></main><script>
+const f=document.querySelector('iframe'),b=document.querySelectorAll('button');const fit=()=>{const d=f.contentDocument;if(d&&d.body){f.style.height='0';f.style.height=d.documentElement.scrollHeight+4+'px'}};
+f.addEventListener('load',fit);addEventListener('resize',fit);if(f.contentDocument&&f.contentDocument.readyState==='complete')fit();
+b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));f.className=x.dataset.c;fit()});
+</script></body></html>
